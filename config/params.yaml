@@ -1,0 +1,230 @@
+# =============================================================================
+# TRAFFIC COMPARE QUBO - single source of truth for every simulation parameter
+# SUMO 1.28.0 / Python 3.10+ (tested with Python 3.13)
+# Labels:
+#   [SOURCE]     value taken from a cited standard/document
+#   [ASSUMPTION] provisional value, must be checked by field survey
+#   [STRUCTURE]  model/format choice, not a traffic calibration value
+# No traffic number is hard-coded in Python; edit this file only.
+# =============================================================================
+
+project:
+  name: "TRAFFIC COMPARE QUBO"
+  random_seed: 42
+  encoding: "utf-8"
+
+paths:
+  networks: "networks"
+  traffic: "traffic"
+  results: "results"
+
+simulation:
+  end_time_s: 3600                 # [STRUCTURE] required scenario length
+  warmup_s: 300                    # [STRUCTURE] metrics exclude first 5 min
+  step_length_s: 1.0               # [STRUCTURE] FSM tick = 1 s
+  decision_interval_s: 5           # [ASSUMPTION] control/state update period
+  time_to_teleport_s: 300          # [ASSUMPTION] SUMO default-like jam timeout
+  gui_delay_ms: 100                # [STRUCTURE] GUI only
+
+network:
+  default_topologies: ["single", "grid2x2"]
+  topology_defs:
+    single:   {kind: "single", rows: 1, cols: 1}
+    grid2x2:  {kind: "grid",   rows: 2, cols: 2}
+    corridor3: {kind: "corridor", rows: 1, cols: 3}
+  phase_count: 4                   # [STRUCTURE] 4 = full movements, 2 = straight only
+  link_length_m: 200.0             # [ASSUMPTION] default intersection spacing
+  short_link_length_m: 120.0       # [STRUCTURE] SC5 spillback variant
+  boundary_length_m: 200.0         # [ASSUMPTION] external approach length
+  speed_limit_mps: 13.89           # [ASSUMPTION] 50 km/h
+  lane_width_m: 3.50               # [ASSUMPTION] typical urban lane width
+  approach_lanes_4ph: 3            # [STRUCTURE] lane0 bus/right, lane1 through, lane2 left
+  approach_lanes_2ph: 1            # [STRUCTURE] formula test, no turns
+  outgoing_lanes_4ph: 3            # [STRUCTURE] storage on exit link
+  outgoing_lanes_2ph: 1
+  right_lane_index: 0              # [STRUCTURE] SUMO lane 0 is right-most
+  through_lane_index: 1
+  left_lane_index: 2
+  lane_allow: ["bus", "passenger", "motorcycle"]  # [STRUCTURE] class permission on all approach lanes
+  straight_bus_connection_allow: ["bus"]          # [STRUCTURE] car/motorbike cannot go straight from lane 0
+  connection_all_allow: ["bus", "passenger", "motorcycle"]
+  boundary_node_type: "priority"
+  junction_node_type: "traffic_light"
+  netconvert_extra_args: ["--no-turnarounds", "true", "--junctions.corner-detail", "5"]
+
+signal:
+  phase_defs_4:
+    - {green_index: 0, name: "P1_NS_THROUGH_RIGHT", sides: ["N", "S"], movements: ["straight", "right"]}
+    - {green_index: 1, name: "P2_NS_LEFT_PROTECTED", sides: ["N", "S"], movements: ["left"]}
+    - {green_index: 2, name: "P3_EW_THROUGH_RIGHT", sides: ["E", "W"], movements: ["straight", "right"]}
+    - {green_index: 3, name: "P4_EW_LEFT_PROTECTED", sides: ["E", "W"], movements: ["left"]}
+  phase_defs_2:
+    - {green_index: 0, name: "P1_NS_THROUGH", sides: ["N", "S"], movements: ["straight"]}
+    - {green_index: 1, name: "P2_EW_THROUGH", sides: ["E", "W"], movements: ["straight"]}
+  phase_slots_per_green: 3         # [STRUCTURE] green, yellow, all-red
+  yellow_s: 3                      # [ASSUMPTION] Vietnamese urban practice; verify locally
+  all_red_s: 2                     # [ASSUMPTION] Vietnamese urban practice; verify locally
+  min_green_s: 10                  # [ASSUMPTION] verify local signal settings
+  max_green_s: 60                  # [ASSUMPTION] verify local signal settings
+  fsm_hold_duration_s: 9999        # [STRUCTURE] Python FSM owns every switch
+  program_fsm_id: "compare_fsm"
+  program_actuated_id: "compare_actuated"
+  actuated:
+    max_gap_s: 3.0                 # [ASSUMPTION] SUMO actuated gap-out
+    detector_gap_s: 2.0            # [ASSUMPTION] SUMO detector placement
+    passing_time_s: 2.0            # [ASSUMPTION] SUMO passing headway
+    show_detectors: "false"
+  fixed_time:
+    cycle_green_total_s: 60        # [STRUCTURE] 4 phases + 4 x (3+2) transitions = 80 s
+    min_phase_green_s: 10          # [ASSUMPTION] matches min_green
+    max_phase_green_s: 60          # [ASSUMPTION] matches max_green
+    fallback_weights: [0.30, 0.15, 0.30, 0.15]  # [ASSUMPTION] split if demand unavailable
+    round_to_s: 5                  # [STRUCTURE] align with 5 s decision cycle
+
+observation:
+  zone_length_m: 55.0              # [STRUCTURE] controller is blind beyond this line
+  queue_speed_threshold_mps: 1.5   # [ASSUMPTION] queued/stopped vehicle
+  occupancy_segments: 3            # [STRUCTURE] near / middle / far within zone
+  link_occupancy_zone_m: 55.0      # [STRUCTURE] same 55 m observation limit
+  arrival_window_s: 5              # [STRUCTURE] sliding window for arrivals
+  state_jsonl: true                # [STRUCTURE]
+
+vehicle_types:
+  car:
+    label: "CAR"
+    vClass: "passenger"
+    length_m: 4.5                  # [ASSUMPTION]
+    width_m: 1.8                   # [ASSUMPTION]
+    min_gap_m: 2.0                 # [ASSUMPTION]
+    accel_mps2: 2.6                # [ASSUMPTION]
+    decel_mps2: 4.5                # [ASSUMPTION]
+    emergency_decel_mps2: 9.0      # [ASSUMPTION]
+    sigma: 0.5                     # [ASSUMPTION] driver imperfection
+    max_speed_mps: 13.89           # [ASSUMPTION]
+    pcu: 1.0                       # [SOURCE] TCVN 4054:2005, standard car = 1.0
+    persons: 1.7                   # [ASSUMPTION] field survey required
+    share: 0.25                    # [ASSUMPTION]
+    color: "0.92,0.92,0.92,1"      # white car, matching the reference image
+    gui_shape: "passenger"
+  motorbike:
+    label: "MOTORBIKE"
+    vClass: "motorcycle"
+    length_m: 2.0                  # [ASSUMPTION]
+    width_m: 0.8                   # [ASSUMPTION]
+    min_gap_m: 0.8                 # [ASSUMPTION]
+    accel_mps2: 4.0                # [ASSUMPTION]
+    decel_mps2: 5.0                # [ASSUMPTION]
+    emergency_decel_mps2: 10.0     # [ASSUMPTION]
+    sigma: 0.5                     # [ASSUMPTION]
+    max_speed_mps: 13.89           # [ASSUMPTION]
+    pcu: 0.3                       # [SOURCE] TCVN 4054:2005 conversion table
+    persons: 1.4                   # [ASSUMPTION] field survey required
+    share: 0.70                    # [ASSUMPTION]
+    color: "0.85,0.10,0.10,1"      # red motorcycle, matching the reference image
+    gui_shape: "motorcycle"
+    lc_sublane: 1.0                # [ASSUMPTION] allow lateral filtering
+    lat_alignment: "compact"
+  bus:
+    label: "BUS"
+    vClass: "bus"
+    length_m: 12.0                 # [ASSUMPTION]
+    width_m: 2.5                   # [ASSUMPTION]
+    min_gap_m: 3.0                 # [ASSUMPTION]
+    accel_mps2: 1.2                # [ASSUMPTION]
+    decel_mps2: 3.0                # [ASSUMPTION]
+    emergency_decel_mps2: 7.0      # [ASSUMPTION]
+    sigma: 0.5                     # [ASSUMPTION]
+    max_speed_mps: 13.89           # [ASSUMPTION]
+    pcu: 2.5                       # [ASSUMPTION] TCVN 4054: 2.0 under 25 seats (plain/hill); 2.5 mountain; verify large bus
+    persons: 20                    # [ASSUMPTION] field survey required
+    share: 0.05                    # [ASSUMPTION]
+    color: "0.10,0.45,0.85,1"      # blue bus, matching the reference image
+    gui_shape: "bus"
+    lc_sublane: 1.0
+    lat_alignment: "center"
+
+traffic:
+  bus_lane_index: 0                # [STRUCTURE] bus-priority/right-turn lane
+  bus_stop_enabled: false          # [STRUCTURE] optional
+  bus_stop_dwell_s: 20             # [ASSUMPTION] only if enabled
+  depart_lane: "best"              # [STRUCTURE] let SUMO choose legal lane
+  depart_speed: "max"              # [ASSUMPTION]
+  turn_rates_default: {left: 0.20, straight: 0.60, right: 0.20}  # [ASSUMPTION]
+  max_route_steps: 12              # [STRUCTURE] safety bound for random-walk route
+  scenarios:
+    SC1:
+      description: "Low flow, balanced"
+      base_vph_per_entry: 450      # [ASSUMPTION] calibrated for no fixed-time gridlock
+      axis_scale: 1.0
+      major_axis_sides: ["E", "W"]
+      periods:
+        - {begin_s: 0, end_s: 3600, rate_scale: 1.0, turns: {left: 0.20, straight: 0.60, right: 0.20}}
+    SC2:
+      description: "High flow, balanced"
+      base_vph_per_entry: 800      # [ASSUMPTION] calibrated for no fixed-time gridlock
+      axis_scale: 1.0
+      major_axis_sides: ["E", "W"]
+      periods:
+        - {begin_s: 0, end_s: 3600, rate_scale: 1.0, turns: {left: 0.20, straight: 0.60, right: 0.20}}
+    SC3:
+      description: "Asymmetric: major axis = 3 x minor axis"
+      base_vph_per_entry: 400      # [ASSUMPTION] minor-axis rate
+      axis_scale: 3.0
+      major_axis_sides: ["E", "W"]
+      periods:
+        - {begin_s: 0, end_s: 3600, rate_scale: 1.0, turns: {left: 0.20, straight: 0.60, right: 0.20}}
+    SC4:
+      description: "Left-turn surge in the second half"
+      base_vph_per_entry: 450      # [ASSUMPTION] calibrated for no fixed-time gridlock
+      axis_scale: 1.0
+      major_axis_sides: ["E", "W"]
+      periods:
+        - {begin_s: 0, end_s: 1800, rate_scale: 1.0, turns: {left: 0.20, straight: 0.60, right: 0.20}}
+        - {begin_s: 1800, end_s: 3600, rate_scale: 1.10, turns: {left: 0.45, straight: 0.40, right: 0.15}}
+    SC5:
+      description: "Short 120 m links + high flow: spillback test"
+      base_vph_per_entry: 900      # [ASSUMPTION] intentionally stressed; teleports allowed here
+      axis_scale: 1.0
+      major_axis_sides: ["E", "W"]
+      link_length_override_m: 120.0
+      periods:
+        - {begin_s: 0, end_s: 3600, rate_scale: 1.0, turns: {left: 0.20, straight: 0.60, right: 0.20}}
+
+sublane:
+  enabled_default: true            # [STRUCTURE] Vietnamese mixed traffic
+  lateral_resolution_m: 0.8        # [ASSUMPTION] filter gap / motorbike width
+
+metrics:
+  percentile: 95                   # [STRUCTURE]
+  emergency_decel_threshold_mps2: -4.5  # [ASSUMPTION] harsh-braking event
+  bus_wait_threshold_s: 60         # [STRUCTURE] long bus wait indicator
+  pcu_map: {car: 1.0, motorbike: 0.3, bus: 2.5}  # [SOURCE] TCVN 4054:2005 + [ASSUMPTION] bus large
+  persons_map: {car: 1.7, motorbike: 1.4, bus: 20}  # [ASSUMPTION]
+
+sensitivity:
+  pcu_motorbike_values: [0.2, 0.3, 0.4]  # [STRUCTURE]
+  pcu_bus_values: [2.0, 2.5, 3.0]        # [STRUCTURE]
+
+qubo_tabu:
+  horizon_k: 8                     # [STRUCTURE] 8 x 5 s = 40 s receding horizon
+  bit_width: 12                    # [STRUCTURE] default FPGA fixed-point signed bit-width (0 = float64)
+  max_iters: 160                   # [STRUCTURE] deterministic Tabu iterations per 5 s step
+  discount_rho: 0.85               # [ASSUMPTION] temporal discount factor across horizon slots
+  weight_mode: "passenger"         # [STRUCTURE] soft bus priority via person weights
+  sat_flow_pcu_s:                  # [ASSUMPTION] empirical lane-group saturation discharge (PCU/s)
+    bus_right: 0.48
+    through: 0.58
+    left: 0.45
+  beta_red: 0.45                   # [ASSUMPTION] anti-starvation red-elapsed weight
+  beta_bus: 0.65                   # [ASSUMPTION] front-bus waiting urgency bonus
+  t_ref_s: 60.0                    # [STRUCTURE] reference waiting normalization (s)
+  eta_dep: 1.0                     # [ASSUMPTION] queue depletion quadratic correction weight
+  c_switch_same_axis: 0.0          # [STRUCTURE] default 0 to avoid double-counting lost-time
+  c_switch_cross_axis: 0.0         # [STRUCTURE] default 0 to avoid double-counting lost-time
+  eta_wave: 0.35                   # [ASSUMPTION] inter-node green-wave platoon coupling weight
+  eta_spill: 1.10                  # [ASSUMPTION] downstream spillback prevention penalty
+  spill_crit: 0.55                 # [ASSUMPTION] critical link area occupancy threshold
+  kappa_pen: 1.50                  # [STRUCTURE] safety multiplier for unconstrained one-hot lambda
+  enable_lost_time: true           # [STRUCTURE]
+  enable_depletion: true           # [STRUCTURE]
+  enable_coupling: true            # [STRUCTURE]

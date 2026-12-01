@@ -1,0 +1,38 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Heavy transient SUMO simulation outputs (regenerated automatically on run)
+traffic/out/
+results/runs/
+results/detail/
+results/state/
+results/tripinfo/
+results/logs/
+results/detector_compare/
+results/gui_preview/
+results/qubo_snapshots/
+results/e2_*.xml
+results/runs.csv
+results/batch_summary.csv
+results/metrics_by_*.csv
+
+# Keep curated final benchmark CSVs, publication figures, and FPGA golden testvectors
+!results/experiments/
+!results/experiments/*.csv
+!results/figures/
+!results/figures/*.png
+!results/fpga_testvectors/
+!results/state_schema.json
+!results/sublane_compare.csv
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
