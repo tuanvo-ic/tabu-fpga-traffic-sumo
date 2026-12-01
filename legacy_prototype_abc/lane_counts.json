@@ -1,0 +1,111 @@
+{
+  "video": "video.mp4",
+  "fps": 29.97002997002997,
+  "window_s": 15,
+  "duration_s": 88.32,
+  "lanes": {
+    "lane_1": {
+      "total": 56,
+      "windows": [
+        {
+          "start_s": 0,
+          "end_s": 15,
+          "count": 0,
+          "by_class": {
+            "car": 0,
+            "motorbike": 0,
+            "bus": 0,
+            "truck": 0
+          }
+        },
+        {
+          "start_s": 15,
+          "end_s": 30,
+          "count": 19,
+          "by_class": {
+            "car": 12,
+            "motorbike": 0,
+            "bus": 0,
+            "truck": 7
+          }
+        }
+      ]
+    },
+    "lane_2": {
+      "total": 101,
+      "windows": [
+        {
+          "start_s": 0,
+          "end_s": 15,
+          "count": 0,
+          "by_class": {
+            "car": 0,
+            "motorbike": 0,
+            "bus": 0,
+            "truck": 0
+          }
+        },
+        {
+          "start_s": 15,
+          "end_s": 30,
+          "count": 5,
+          "by_class": {
+            "car": 3,
+            "motorbike": 2,
+            "bus": 0,
+            "truck": 0
+          }
+        },
+        {
+          "start_s": 30,
+          "end_s": 45,
+          "count": 17,
+          "by_class": {
+            "car": 12,
+            "motorbike": 0,
+            "bus": 0,
+            "truck": 5
+          }
+        }
+      ]
+    },
+    "lane_3": {
+      "total": 42,
+      "windows": [
+        {
+          "start_s": 0,
+          "end_s": 15,
+          "count": 0,
+          "by_class": {
+            "car": 0,
+            "motorbike": 0,
+            "bus": 0,
+            "truck": 0
+          }
+        },
+        {
+          "start_s": 15,
+          "end_s": 30,
+          "count": 8,
+          "by_class": {
+            "car": 2,
+            "motorbike": 2,
+            "bus": 0,
+            "truck": 4
+          }
+        },
+        {
+          "start_s": 30,
+          "end_s": 45,
+          "count": 6,
+          "by_class": {
+            "car": 5,
+            "motorbike": 0,
+            "bus": 0,
+            "truck": 1
+          }
+        }
+      ]
+    }
+  }
+}
