@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<connections>
+  <connection from="J00_N_in" to="J00_S_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J00_E_in" to="J00_W_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J00_S_in" to="J00_N_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J00_W_in" to="J00_E_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+</connections>

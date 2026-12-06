@@ -1,0 +1,5 @@
+junction,approach,lane,edge,to_edge,movement,allow,link_index,link_index2,green_phase,phase_name
+J00,N,0,J00_N_in,J00_S_out,straight,passenger bus motorcycle,0,,1,P1_NS_THROUGH
+J00,E,0,J00_E_in,J00_W_out,straight,passenger bus motorcycle,1,,2,P2_EW_THROUGH
+J00,S,0,J00_S_in,J00_N_out,straight,passenger bus motorcycle,2,,1,P1_NS_THROUGH
+J00,W,0,J00_W_in,J00_E_out,straight,passenger bus motorcycle,3,,2,P2_EW_THROUGH

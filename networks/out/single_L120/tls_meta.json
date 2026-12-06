@@ -1,0 +1,254 @@
+{
+  "J00": {
+    "approaches": {
+      "E": {
+        "edge": "J00_E_in",
+        "groups": {
+          "bus_right": {
+            "green_indices": [
+              2
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              4,
+              5
+            ],
+            "movements": [
+              "right",
+              "straight"
+            ]
+          },
+          "left": {
+            "green_indices": [
+              3
+            ],
+            "lanes": [
+              2
+            ],
+            "link_indices": [
+              7
+            ],
+            "movements": [
+              "left"
+            ]
+          },
+          "through": {
+            "green_indices": [
+              2
+            ],
+            "lanes": [
+              1
+            ],
+            "link_indices": [
+              6
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      },
+      "N": {
+        "edge": "J00_N_in",
+        "groups": {
+          "bus_right": {
+            "green_indices": [
+              0
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              0,
+              1
+            ],
+            "movements": [
+              "right",
+              "straight"
+            ]
+          },
+          "left": {
+            "green_indices": [
+              1
+            ],
+            "lanes": [
+              2
+            ],
+            "link_indices": [
+              3
+            ],
+            "movements": [
+              "left"
+            ]
+          },
+          "through": {
+            "green_indices": [
+              0
+            ],
+            "lanes": [
+              1
+            ],
+            "link_indices": [
+              2
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      },
+      "S": {
+        "edge": "J00_S_in",
+        "groups": {
+          "bus_right": {
+            "green_indices": [
+              0
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              8,
+              9
+            ],
+            "movements": [
+              "right",
+              "straight"
+            ]
+          },
+          "left": {
+            "green_indices": [
+              1
+            ],
+            "lanes": [
+              2
+            ],
+            "link_indices": [
+              11
+            ],
+            "movements": [
+              "left"
+            ]
+          },
+          "through": {
+            "green_indices": [
+              0
+            ],
+            "lanes": [
+              1
+            ],
+            "link_indices": [
+              10
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      },
+      "W": {
+        "edge": "J00_W_in",
+        "groups": {
+          "bus_right": {
+            "green_indices": [
+              2
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              12,
+              13
+            ],
+            "movements": [
+              "right",
+              "straight"
+            ]
+          },
+          "left": {
+            "green_indices": [
+              3
+            ],
+            "lanes": [
+              2
+            ],
+            "link_indices": [
+              15
+            ],
+            "movements": [
+              "left"
+            ]
+          },
+          "through": {
+            "green_indices": [
+              2
+            ],
+            "lanes": [
+              1
+            ],
+            "link_indices": [
+              14
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      }
+    },
+    "green_indices": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "id": "J00",
+    "n_links": 16,
+    "phase_kinds": [
+      "green",
+      "yellow",
+      "all_red",
+      "green",
+      "yellow",
+      "all_red",
+      "green",
+      "yellow",
+      "all_red",
+      "green",
+      "yellow",
+      "all_red"
+    ],
+    "phase_names": [
+      "P1_NS_THROUGH_RIGHT",
+      "P1_NS_THROUGH_RIGHT_YELLOW",
+      "P1_NS_THROUGH_RIGHT_ALL_RED",
+      "P2_NS_LEFT_PROTECTED",
+      "P2_NS_LEFT_PROTECTED_YELLOW",
+      "P2_NS_LEFT_PROTECTED_ALL_RED",
+      "P3_EW_THROUGH_RIGHT",
+      "P3_EW_THROUGH_RIGHT_YELLOW",
+      "P3_EW_THROUGH_RIGHT_ALL_RED",
+      "P4_EW_LEFT_PROTECTED",
+      "P4_EW_LEFT_PROTECTED_YELLOW",
+      "P4_EW_LEFT_PROTECTED_ALL_RED"
+    ],
+    "phase_states": [
+      "GGGrrrrrGGGrrrrr",
+      "yyyrrrrryyyrrrrr",
+      "rrrrrrrrrrrrrrrr",
+      "rrrGrrrrrrrGrrrr",
+      "rrryrrrrrrryrrrr",
+      "rrrrrrrrrrrrrrrr",
+      "rrrrGGGrrrrrGGGr",
+      "rrrryyyrrrrryyyr",
+      "rrrrrrrrrrrrrrrr",
+      "rrrrrrrGrrrrrrrG",
+      "rrrrrrryrrrrrrry",
+      "rrrrrrrrrrrrrrrr"
+    ],
+    "program_actuated": "compare_actuated",
+    "program_fsm": "compare_fsm"
+  }
+}

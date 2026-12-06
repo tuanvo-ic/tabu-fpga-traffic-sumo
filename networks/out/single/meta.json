@@ -1,0 +1,168 @@
+{
+  "boundary_length_m": 200.0,
+  "cols": 1,
+  "detectors_add_xml": "detectors.add.xml",
+  "edge_types": {
+    "J00_E_in": "entry",
+    "J00_E_out": "exit",
+    "J00_N_in": "entry",
+    "J00_N_out": "exit",
+    "J00_S_in": "entry",
+    "J00_S_out": "exit",
+    "J00_W_in": "entry",
+    "J00_W_out": "exit"
+  },
+  "edges": {
+    "J00_E_in": {
+      "from": "B_J00_E",
+      "id": "J00_E_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J00_E_out": {
+      "from": "J00",
+      "id": "J00_E_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J00_E",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J00_N_in": {
+      "from": "B_J00_N",
+      "id": "J00_N_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J00_N_out": {
+      "from": "J00",
+      "id": "J00_N_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J00_N",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J00_S_in": {
+      "from": "B_J00_S",
+      "id": "J00_S_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J00_S_out": {
+      "from": "J00",
+      "id": "J00_S_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J00_S",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J00_W_in": {
+      "from": "B_J00_W",
+      "id": "J00_W_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J00_W_out": {
+      "from": "J00",
+      "id": "J00_W_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J00_W",
+      "type": "exit",
+      "width": 3.5
+    }
+  },
+  "entries": [
+    {
+      "boundary_node": "B_J00_N",
+      "edge": "J00_N_in",
+      "junction": "J00",
+      "side": "N"
+    },
+    {
+      "boundary_node": "B_J00_E",
+      "edge": "J00_E_in",
+      "junction": "J00",
+      "side": "E"
+    },
+    {
+      "boundary_node": "B_J00_S",
+      "edge": "J00_S_in",
+      "junction": "J00",
+      "side": "S"
+    },
+    {
+      "boundary_node": "B_J00_W",
+      "edge": "J00_W_in",
+      "junction": "J00",
+      "side": "W"
+    }
+  ],
+  "junction_ids": [
+    "J00"
+  ],
+  "junctions": {
+    "J00": {
+      "col": 0,
+      "id": "J00",
+      "row": 0,
+      "sides": {
+        "E": {
+          "boundary_node": "B_J00_E",
+          "incoming": "J00_E_in",
+          "neighbor": null,
+          "outgoing": "J00_E_out"
+        },
+        "N": {
+          "boundary_node": "B_J00_N",
+          "incoming": "J00_N_in",
+          "neighbor": null,
+          "outgoing": "J00_N_out"
+        },
+        "S": {
+          "boundary_node": "B_J00_S",
+          "incoming": "J00_S_in",
+          "neighbor": null,
+          "outgoing": "J00_S_out"
+        },
+        "W": {
+          "boundary_node": "B_J00_W",
+          "incoming": "J00_W_in",
+          "neighbor": null,
+          "outgoing": "J00_W_out"
+        }
+      },
+      "x": 0.0,
+      "y": 0.0
+    }
+  },
+  "lane_movements_csv": "lane_movements.csv",
+  "length_m": 200.0,
+  "name": "single",
+  "phase_count": 4,
+  "rows": 1,
+  "signals_add_xml": "signals.add.xml",
+  "topology": "single"
+}

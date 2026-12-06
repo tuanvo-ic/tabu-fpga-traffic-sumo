@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <laneAreaDetector id="e2_J00_N_0" lane="J00_N_in_0" pos="145.00" length="55.00" freq="1" file="D:\SUMO\TRAFFIC COMPARE QUBO\results\e2_single_2ph.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2_J00_E_0" lane="J00_E_in_0" pos="145.00" length="55.00" freq="1" file="D:\SUMO\TRAFFIC COMPARE QUBO\results\e2_single_2ph.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2_J00_S_0" lane="J00_S_in_0" pos="145.00" length="55.00" freq="1" file="D:\SUMO\TRAFFIC COMPARE QUBO\results\e2_single_2ph.xml" friendlyPos="true" />
+  <laneAreaDetector id="e2_J00_W_0" lane="J00_W_in_0" pos="145.00" length="55.00" freq="1" file="D:\SUMO\TRAFFIC COMPARE QUBO\results\e2_single_2ph.xml" friendlyPos="true" />
+</additional>

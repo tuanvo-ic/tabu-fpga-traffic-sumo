@@ -1,0 +1,20 @@
+SIGNAL CONFLICT CHECK
+ J00 P1_NS_THROUGH_RIGHT          active=[0, 1, 2, 8, 9, 10] OK
+ J00 P2_NS_LEFT_PROTECTED         active=[3, 11] OK
+ J00 P3_EW_THROUGH_RIGHT          active=[4, 5, 6, 12, 13, 14] OK
+ J00 P4_EW_LEFT_PROTECTED         active=[7, 15] OK
+ J01 P1_NS_THROUGH_RIGHT          active=[0, 1, 2, 8, 9, 10] OK
+ J01 P2_NS_LEFT_PROTECTED         active=[3, 11] OK
+ J01 P3_EW_THROUGH_RIGHT          active=[4, 5, 6, 12, 13, 14] OK
+ J01 P4_EW_LEFT_PROTECTED         active=[7, 15] OK
+ J10 P1_NS_THROUGH_RIGHT          active=[0, 1, 2, 8, 9, 10] OK
+ J10 P2_NS_LEFT_PROTECTED         active=[3, 11] OK
+ J10 P3_EW_THROUGH_RIGHT          active=[4, 5, 6, 12, 13, 14] OK
+ J10 P4_EW_LEFT_PROTECTED         active=[7, 15] OK
+ J11 P1_NS_THROUGH_RIGHT          active=[0, 1, 2, 8, 9, 10] OK
+ J11 P2_NS_LEFT_PROTECTED         active=[3, 11] OK
+ J11 P3_EW_THROUGH_RIGHT          active=[4, 5, 6, 12, 13, 14] OK
+ J11 P4_EW_LEFT_PROTECTED         active=[7, 15] OK
+conflict_violations=0
+LANE ORPHAN CHECK
+orphan_problems=0

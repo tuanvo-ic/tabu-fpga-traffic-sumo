@@ -1,0 +1,6 @@
+SIGNAL CONFLICT CHECK
+ J00 P1_NS_THROUGH                active=[0, 2] OK
+ J00 P2_EW_THROUGH                active=[1, 3] OK
+conflict_violations=0
+LANE ORPHAN CHECK
+orphan_problems=0

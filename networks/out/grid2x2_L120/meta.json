@@ -1,0 +1,470 @@
+{
+  "boundary_length_m": 200.0,
+  "cols": 2,
+  "detectors_add_xml": "detectors.add.xml",
+  "edge_types": {
+    "E_J00_J01": "internal",
+    "E_J00_J10": "internal",
+    "E_J01_J00": "internal",
+    "E_J01_J11": "internal",
+    "E_J10_J00": "internal",
+    "E_J10_J11": "internal",
+    "E_J11_J01": "internal",
+    "E_J11_J10": "internal",
+    "J00_N_in": "entry",
+    "J00_N_out": "exit",
+    "J00_W_in": "entry",
+    "J00_W_out": "exit",
+    "J01_E_in": "entry",
+    "J01_E_out": "exit",
+    "J01_N_in": "entry",
+    "J01_N_out": "exit",
+    "J10_S_in": "entry",
+    "J10_S_out": "exit",
+    "J10_W_in": "entry",
+    "J10_W_out": "exit",
+    "J11_E_in": "entry",
+    "J11_E_out": "exit",
+    "J11_S_in": "entry",
+    "J11_S_out": "exit"
+  },
+  "edges": {
+    "E_J00_J01": {
+      "from": "J00",
+      "id": "E_J00_J01",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J01",
+      "type": "internal",
+      "width": 3.5
+    },
+    "E_J00_J10": {
+      "from": "J00",
+      "id": "E_J00_J10",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J10",
+      "type": "internal",
+      "width": 3.5
+    },
+    "E_J01_J00": {
+      "from": "J01",
+      "id": "E_J01_J00",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "internal",
+      "width": 3.5
+    },
+    "E_J01_J11": {
+      "from": "J01",
+      "id": "E_J01_J11",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J11",
+      "type": "internal",
+      "width": 3.5
+    },
+    "E_J10_J00": {
+      "from": "J10",
+      "id": "E_J10_J00",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "internal",
+      "width": 3.5
+    },
+    "E_J10_J11": {
+      "from": "J10",
+      "id": "E_J10_J11",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J11",
+      "type": "internal",
+      "width": 3.5
+    },
+    "E_J11_J01": {
+      "from": "J11",
+      "id": "E_J11_J01",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J01",
+      "type": "internal",
+      "width": 3.5
+    },
+    "E_J11_J10": {
+      "from": "J11",
+      "id": "E_J11_J10",
+      "length": 120.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J10",
+      "type": "internal",
+      "width": 3.5
+    },
+    "J00_N_in": {
+      "from": "B_J00_N",
+      "id": "J00_N_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J00_N_out": {
+      "from": "J00",
+      "id": "J00_N_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J00_N",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J00_W_in": {
+      "from": "B_J00_W",
+      "id": "J00_W_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J00",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J00_W_out": {
+      "from": "J00",
+      "id": "J00_W_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J00_W",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J01_E_in": {
+      "from": "B_J01_E",
+      "id": "J01_E_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J01",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J01_E_out": {
+      "from": "J01",
+      "id": "J01_E_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J01_E",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J01_N_in": {
+      "from": "B_J01_N",
+      "id": "J01_N_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J01",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J01_N_out": {
+      "from": "J01",
+      "id": "J01_N_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J01_N",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J10_S_in": {
+      "from": "B_J10_S",
+      "id": "J10_S_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J10",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J10_S_out": {
+      "from": "J10",
+      "id": "J10_S_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J10_S",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J10_W_in": {
+      "from": "B_J10_W",
+      "id": "J10_W_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J10",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J10_W_out": {
+      "from": "J10",
+      "id": "J10_W_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J10_W",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J11_E_in": {
+      "from": "B_J11_E",
+      "id": "J11_E_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J11",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J11_E_out": {
+      "from": "J11",
+      "id": "J11_E_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J11_E",
+      "type": "exit",
+      "width": 3.5
+    },
+    "J11_S_in": {
+      "from": "B_J11_S",
+      "id": "J11_S_in",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "J11",
+      "type": "entry",
+      "width": 3.5
+    },
+    "J11_S_out": {
+      "from": "J11",
+      "id": "J11_S_out",
+      "length": 200.0,
+      "num_lanes": 3,
+      "speed": 13.89,
+      "to": "B_J11_S",
+      "type": "exit",
+      "width": 3.5
+    }
+  },
+  "entries": [
+    {
+      "boundary_node": "B_J00_N",
+      "edge": "J00_N_in",
+      "junction": "J00",
+      "side": "N"
+    },
+    {
+      "boundary_node": "B_J00_W",
+      "edge": "J00_W_in",
+      "junction": "J00",
+      "side": "W"
+    },
+    {
+      "boundary_node": "B_J01_N",
+      "edge": "J01_N_in",
+      "junction": "J01",
+      "side": "N"
+    },
+    {
+      "boundary_node": "B_J01_E",
+      "edge": "J01_E_in",
+      "junction": "J01",
+      "side": "E"
+    },
+    {
+      "boundary_node": "B_J10_S",
+      "edge": "J10_S_in",
+      "junction": "J10",
+      "side": "S"
+    },
+    {
+      "boundary_node": "B_J10_W",
+      "edge": "J10_W_in",
+      "junction": "J10",
+      "side": "W"
+    },
+    {
+      "boundary_node": "B_J11_E",
+      "edge": "J11_E_in",
+      "junction": "J11",
+      "side": "E"
+    },
+    {
+      "boundary_node": "B_J11_S",
+      "edge": "J11_S_in",
+      "junction": "J11",
+      "side": "S"
+    }
+  ],
+  "junction_ids": [
+    "J00",
+    "J01",
+    "J10",
+    "J11"
+  ],
+  "junctions": {
+    "J00": {
+      "col": 0,
+      "id": "J00",
+      "row": 0,
+      "sides": {
+        "E": {
+          "boundary_node": null,
+          "incoming": "E_J01_J00",
+          "neighbor": "J01",
+          "outgoing": "E_J00_J01"
+        },
+        "N": {
+          "boundary_node": "B_J00_N",
+          "incoming": "J00_N_in",
+          "neighbor": null,
+          "outgoing": "J00_N_out"
+        },
+        "S": {
+          "boundary_node": null,
+          "incoming": "E_J10_J00",
+          "neighbor": "J10",
+          "outgoing": "E_J00_J10"
+        },
+        "W": {
+          "boundary_node": "B_J00_W",
+          "incoming": "J00_W_in",
+          "neighbor": null,
+          "outgoing": "J00_W_out"
+        }
+      },
+      "x": 0.0,
+      "y": 0.0
+    },
+    "J01": {
+      "col": 1,
+      "id": "J01",
+      "row": 0,
+      "sides": {
+        "E": {
+          "boundary_node": "B_J01_E",
+          "incoming": "J01_E_in",
+          "neighbor": null,
+          "outgoing": "J01_E_out"
+        },
+        "N": {
+          "boundary_node": "B_J01_N",
+          "incoming": "J01_N_in",
+          "neighbor": null,
+          "outgoing": "J01_N_out"
+        },
+        "S": {
+          "boundary_node": null,
+          "incoming": "E_J11_J01",
+          "neighbor": "J11",
+          "outgoing": "E_J01_J11"
+        },
+        "W": {
+          "boundary_node": null,
+          "incoming": "E_J00_J01",
+          "neighbor": "J00",
+          "outgoing": "E_J01_J00"
+        }
+      },
+      "x": 120.0,
+      "y": 0.0
+    },
+    "J10": {
+      "col": 0,
+      "id": "J10",
+      "row": 1,
+      "sides": {
+        "E": {
+          "boundary_node": null,
+          "incoming": "E_J11_J10",
+          "neighbor": "J11",
+          "outgoing": "E_J10_J11"
+        },
+        "N": {
+          "boundary_node": null,
+          "incoming": "E_J00_J10",
+          "neighbor": "J00",
+          "outgoing": "E_J10_J00"
+        },
+        "S": {
+          "boundary_node": "B_J10_S",
+          "incoming": "J10_S_in",
+          "neighbor": null,
+          "outgoing": "J10_S_out"
+        },
+        "W": {
+          "boundary_node": "B_J10_W",
+          "incoming": "J10_W_in",
+          "neighbor": null,
+          "outgoing": "J10_W_out"
+        }
+      },
+      "x": 0.0,
+      "y": -120.0
+    },
+    "J11": {
+      "col": 1,
+      "id": "J11",
+      "row": 1,
+      "sides": {
+        "E": {
+          "boundary_node": "B_J11_E",
+          "incoming": "J11_E_in",
+          "neighbor": null,
+          "outgoing": "J11_E_out"
+        },
+        "N": {
+          "boundary_node": null,
+          "incoming": "E_J01_J11",
+          "neighbor": "J01",
+          "outgoing": "E_J11_J01"
+        },
+        "S": {
+          "boundary_node": "B_J11_S",
+          "incoming": "J11_S_in",
+          "neighbor": null,
+          "outgoing": "J11_S_out"
+        },
+        "W": {
+          "boundary_node": null,
+          "incoming": "E_J10_J11",
+          "neighbor": "J10",
+          "outgoing": "E_J11_J10"
+        }
+      },
+      "x": 120.0,
+      "y": -120.0
+    }
+  },
+  "lane_movements_csv": "lane_movements.csv",
+  "length_m": 120.0,
+  "name": "grid2x2_L120",
+  "phase_count": 4,
+  "rows": 2,
+  "signals_add_xml": "signals.add.xml",
+  "topology": "grid"
+}

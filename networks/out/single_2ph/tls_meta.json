@@ -1,0 +1,114 @@
+{
+  "J00": {
+    "approaches": {
+      "E": {
+        "edge": "J00_E_in",
+        "groups": {
+          "through": {
+            "green_indices": [
+              1
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              1
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      },
+      "N": {
+        "edge": "J00_N_in",
+        "groups": {
+          "through": {
+            "green_indices": [
+              0
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              0
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      },
+      "S": {
+        "edge": "J00_S_in",
+        "groups": {
+          "through": {
+            "green_indices": [
+              0
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              2
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      },
+      "W": {
+        "edge": "J00_W_in",
+        "groups": {
+          "through": {
+            "green_indices": [
+              1
+            ],
+            "lanes": [
+              0
+            ],
+            "link_indices": [
+              3
+            ],
+            "movements": [
+              "straight"
+            ]
+          }
+        }
+      }
+    },
+    "green_indices": [
+      0,
+      1
+    ],
+    "id": "J00",
+    "n_links": 4,
+    "phase_kinds": [
+      "green",
+      "yellow",
+      "all_red",
+      "green",
+      "yellow",
+      "all_red"
+    ],
+    "phase_names": [
+      "P1_NS_THROUGH",
+      "P1_NS_THROUGH_YELLOW",
+      "P1_NS_THROUGH_ALL_RED",
+      "P2_EW_THROUGH",
+      "P2_EW_THROUGH_YELLOW",
+      "P2_EW_THROUGH_ALL_RED"
+    ],
+    "phase_states": [
+      "GrGr",
+      "yryr",
+      "rrrr",
+      "rGrG",
+      "ryry",
+      "rrrr"
+    ],
+    "program_actuated": "compare_actuated",
+    "program_fsm": "compare_fsm"
+  }
+}

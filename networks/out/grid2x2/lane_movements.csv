@@ -1,0 +1,65 @@
+junction,approach,lane,edge,to_edge,movement,allow,link_index,link_index2,green_phase,phase_name
+J00,N,0,J00_N_in,J00_W_out,right,passenger bus motorcycle,0,,1,P1_NS_THROUGH_RIGHT
+J00,N,0,J00_N_in,E_J00_J10,straight,bus,1,,1,P1_NS_THROUGH_RIGHT
+J00,N,1,J00_N_in,E_J00_J10,straight,passenger bus motorcycle,2,,1,P1_NS_THROUGH_RIGHT
+J00,N,2,J00_N_in,E_J00_J01,left,passenger bus motorcycle,3,,2,P2_NS_LEFT_PROTECTED
+J00,E,0,E_J01_J00,J00_N_out,right,passenger bus motorcycle,4,,3,P3_EW_THROUGH_RIGHT
+J00,E,0,E_J01_J00,J00_W_out,straight,bus,5,,3,P3_EW_THROUGH_RIGHT
+J00,E,1,E_J01_J00,J00_W_out,straight,passenger bus motorcycle,6,,3,P3_EW_THROUGH_RIGHT
+J00,E,2,E_J01_J00,E_J00_J10,left,passenger bus motorcycle,7,,4,P4_EW_LEFT_PROTECTED
+J00,S,0,E_J10_J00,E_J00_J01,right,passenger bus motorcycle,8,,1,P1_NS_THROUGH_RIGHT
+J00,S,0,E_J10_J00,J00_N_out,straight,bus,9,,1,P1_NS_THROUGH_RIGHT
+J00,S,1,E_J10_J00,J00_N_out,straight,passenger bus motorcycle,10,,1,P1_NS_THROUGH_RIGHT
+J00,S,2,E_J10_J00,J00_W_out,left,passenger bus motorcycle,11,,2,P2_NS_LEFT_PROTECTED
+J00,W,0,J00_W_in,E_J00_J10,right,passenger bus motorcycle,12,,3,P3_EW_THROUGH_RIGHT
+J00,W,0,J00_W_in,E_J00_J01,straight,bus,13,,3,P3_EW_THROUGH_RIGHT
+J00,W,1,J00_W_in,E_J00_J01,straight,passenger bus motorcycle,14,,3,P3_EW_THROUGH_RIGHT
+J00,W,2,J00_W_in,J00_N_out,left,passenger bus motorcycle,15,,4,P4_EW_LEFT_PROTECTED
+J01,N,0,J01_N_in,E_J01_J00,right,passenger bus motorcycle,0,,1,P1_NS_THROUGH_RIGHT
+J01,N,0,J01_N_in,E_J01_J11,straight,bus,1,,1,P1_NS_THROUGH_RIGHT
+J01,N,1,J01_N_in,E_J01_J11,straight,passenger bus motorcycle,2,,1,P1_NS_THROUGH_RIGHT
+J01,N,2,J01_N_in,J01_E_out,left,passenger bus motorcycle,3,,2,P2_NS_LEFT_PROTECTED
+J01,E,0,J01_E_in,J01_N_out,right,passenger bus motorcycle,4,,3,P3_EW_THROUGH_RIGHT
+J01,E,0,J01_E_in,E_J01_J00,straight,bus,5,,3,P3_EW_THROUGH_RIGHT
+J01,E,1,J01_E_in,E_J01_J00,straight,passenger bus motorcycle,6,,3,P3_EW_THROUGH_RIGHT
+J01,E,2,J01_E_in,E_J01_J11,left,passenger bus motorcycle,7,,4,P4_EW_LEFT_PROTECTED
+J01,S,0,E_J11_J01,J01_E_out,right,passenger bus motorcycle,8,,1,P1_NS_THROUGH_RIGHT
+J01,S,0,E_J11_J01,J01_N_out,straight,bus,9,,1,P1_NS_THROUGH_RIGHT
+J01,S,1,E_J11_J01,J01_N_out,straight,passenger bus motorcycle,10,,1,P1_NS_THROUGH_RIGHT
+J01,S,2,E_J11_J01,E_J01_J00,left,passenger bus motorcycle,11,,2,P2_NS_LEFT_PROTECTED
+J01,W,0,E_J00_J01,E_J01_J11,right,passenger bus motorcycle,12,,3,P3_EW_THROUGH_RIGHT
+J01,W,0,E_J00_J01,J01_E_out,straight,bus,13,,3,P3_EW_THROUGH_RIGHT
+J01,W,1,E_J00_J01,J01_E_out,straight,passenger bus motorcycle,14,,3,P3_EW_THROUGH_RIGHT
+J01,W,2,E_J00_J01,J01_N_out,left,passenger bus motorcycle,15,,4,P4_EW_LEFT_PROTECTED
+J10,N,0,E_J00_J10,J10_W_out,right,passenger bus motorcycle,0,,1,P1_NS_THROUGH_RIGHT
+J10,N,0,E_J00_J10,J10_S_out,straight,bus,1,,1,P1_NS_THROUGH_RIGHT
+J10,N,1,E_J00_J10,J10_S_out,straight,passenger bus motorcycle,2,,1,P1_NS_THROUGH_RIGHT
+J10,N,2,E_J00_J10,E_J10_J11,left,passenger bus motorcycle,3,,2,P2_NS_LEFT_PROTECTED
+J10,E,0,E_J11_J10,E_J10_J00,right,passenger bus motorcycle,4,,3,P3_EW_THROUGH_RIGHT
+J10,E,0,E_J11_J10,J10_W_out,straight,bus,5,,3,P3_EW_THROUGH_RIGHT
+J10,E,1,E_J11_J10,J10_W_out,straight,passenger bus motorcycle,6,,3,P3_EW_THROUGH_RIGHT
+J10,E,2,E_J11_J10,J10_S_out,left,passenger bus motorcycle,7,,4,P4_EW_LEFT_PROTECTED
+J10,S,0,J10_S_in,E_J10_J11,right,passenger bus motorcycle,8,,1,P1_NS_THROUGH_RIGHT
+J10,S,0,J10_S_in,E_J10_J00,straight,bus,9,,1,P1_NS_THROUGH_RIGHT
+J10,S,1,J10_S_in,E_J10_J00,straight,passenger bus motorcycle,10,,1,P1_NS_THROUGH_RIGHT
+J10,S,2,J10_S_in,J10_W_out,left,passenger bus motorcycle,11,,2,P2_NS_LEFT_PROTECTED
+J10,W,0,J10_W_in,J10_S_out,right,passenger bus motorcycle,12,,3,P3_EW_THROUGH_RIGHT
+J10,W,0,J10_W_in,E_J10_J11,straight,bus,13,,3,P3_EW_THROUGH_RIGHT
+J10,W,1,J10_W_in,E_J10_J11,straight,passenger bus motorcycle,14,,3,P3_EW_THROUGH_RIGHT
+J10,W,2,J10_W_in,E_J10_J00,left,passenger bus motorcycle,15,,4,P4_EW_LEFT_PROTECTED
+J11,N,0,E_J01_J11,E_J11_J10,right,passenger bus motorcycle,0,,1,P1_NS_THROUGH_RIGHT
+J11,N,0,E_J01_J11,J11_S_out,straight,bus,1,,1,P1_NS_THROUGH_RIGHT
+J11,N,1,E_J01_J11,J11_S_out,straight,passenger bus motorcycle,2,,1,P1_NS_THROUGH_RIGHT
+J11,N,2,E_J01_J11,J11_E_out,left,passenger bus motorcycle,3,,2,P2_NS_LEFT_PROTECTED
+J11,E,0,J11_E_in,E_J11_J01,right,passenger bus motorcycle,4,,3,P3_EW_THROUGH_RIGHT
+J11,E,0,J11_E_in,E_J11_J10,straight,bus,5,,3,P3_EW_THROUGH_RIGHT
+J11,E,1,J11_E_in,E_J11_J10,straight,passenger bus motorcycle,6,,3,P3_EW_THROUGH_RIGHT
+J11,E,2,J11_E_in,J11_S_out,left,passenger bus motorcycle,7,,4,P4_EW_LEFT_PROTECTED
+J11,S,0,J11_S_in,J11_E_out,right,passenger bus motorcycle,8,,1,P1_NS_THROUGH_RIGHT
+J11,S,0,J11_S_in,E_J11_J01,straight,bus,9,,1,P1_NS_THROUGH_RIGHT
+J11,S,1,J11_S_in,E_J11_J01,straight,passenger bus motorcycle,10,,1,P1_NS_THROUGH_RIGHT
+J11,S,2,J11_S_in,E_J11_J10,left,passenger bus motorcycle,11,,2,P2_NS_LEFT_PROTECTED
+J11,W,0,E_J10_J11,J11_S_out,right,passenger bus motorcycle,12,,3,P3_EW_THROUGH_RIGHT
+J11,W,0,E_J10_J11,J11_E_out,straight,bus,13,,3,P3_EW_THROUGH_RIGHT
+J11,W,1,E_J10_J11,J11_E_out,straight,passenger bus motorcycle,14,,3,P3_EW_THROUGH_RIGHT
+J11,W,2,E_J10_J11,E_J11_J01,left,passenger bus motorcycle,15,,4,P4_EW_LEFT_PROTECTED

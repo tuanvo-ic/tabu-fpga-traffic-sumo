@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='utf-8'?>
+<connections>
+  <connection from="J00_N_in" to="J00_W_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J00_N_in" to="E_J00_J10" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J00_N_in" to="E_J00_J10" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J00_N_in" to="E_J00_J01" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J01_J00" to="J00_N_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J01_J00" to="J00_W_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J01_J00" to="J00_W_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J01_J00" to="E_J00_J10" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J10_J00" to="E_J00_J01" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J10_J00" to="J00_N_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J10_J00" to="J00_N_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J10_J00" to="J00_W_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="J00_W_in" to="E_J00_J10" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J00_W_in" to="E_J00_J01" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J00_W_in" to="E_J00_J01" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J00_W_in" to="J00_N_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="J01_N_in" to="E_J01_J00" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J01_N_in" to="E_J01_J11" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J01_N_in" to="E_J01_J11" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J01_N_in" to="J01_E_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="J01_E_in" to="J01_N_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J01_E_in" to="E_J01_J00" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J01_E_in" to="E_J01_J00" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J01_E_in" to="E_J01_J11" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J11_J01" to="J01_E_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J11_J01" to="J01_N_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J11_J01" to="J01_N_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J11_J01" to="E_J01_J00" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J00_J01" to="E_J01_J11" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J00_J01" to="J01_E_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J00_J01" to="J01_E_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J00_J01" to="J01_N_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J00_J10" to="J10_W_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J00_J10" to="J10_S_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J00_J10" to="J10_S_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J00_J10" to="E_J10_J11" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J11_J10" to="E_J10_J00" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J11_J10" to="J10_W_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J11_J10" to="J10_W_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J11_J10" to="J10_S_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="J10_S_in" to="E_J10_J11" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J10_S_in" to="E_J10_J00" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J10_S_in" to="E_J10_J00" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J10_S_in" to="J10_W_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="J10_W_in" to="J10_S_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J10_W_in" to="E_J10_J11" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J10_W_in" to="E_J10_J11" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J10_W_in" to="E_J10_J00" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J01_J11" to="E_J11_J10" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J01_J11" to="J11_S_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J01_J11" to="J11_S_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J01_J11" to="J11_E_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="J11_E_in" to="E_J11_J01" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J11_E_in" to="E_J11_J10" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J11_E_in" to="E_J11_J10" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J11_E_in" to="J11_S_out" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="J11_S_in" to="J11_E_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="J11_S_in" to="E_J11_J01" fromLane="0" toLane="0" allow="bus" />
+  <connection from="J11_S_in" to="E_J11_J01" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="J11_S_in" to="E_J11_J10" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+  <connection from="E_J10_J11" to="J11_S_out" fromLane="0" toLane="0" allow="bus passenger motorcycle" />
+  <connection from="E_J10_J11" to="J11_E_out" fromLane="0" toLane="0" allow="bus" />
+  <connection from="E_J10_J11" to="J11_E_out" fromLane="1" toLane="1" allow="bus passenger motorcycle" />
+  <connection from="E_J10_J11" to="E_J11_J01" fromLane="2" toLane="2" allow="bus passenger motorcycle" />
+</connections>

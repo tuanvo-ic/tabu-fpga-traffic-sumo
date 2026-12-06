@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<net xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.20" junctionCornerDetail="5" limitTurnSpeed="5.50" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+  <location netOffset="200.00,200.00" convBoundary="0.00,0.00,400.00,400.00" origBoundary="-200.00,-200.00,200.00,200.00" projParameter="!" />
+  <edge id=":J00_0" function="internal">
+    <lane id=":J00_0_0" index="0" allow="passenger bus motorcycle" speed="13.89" length="15.00" width="3.50" shape="198.25,207.50 198.25,192.50" />
+  </edge>
+  <edge id=":J00_1" function="internal">
+    <lane id=":J00_1_0" index="0" allow="passenger bus motorcycle" speed="13.89" length="15.00" width="3.50" shape="207.50,201.75 192.50,201.75" />
+  </edge>
+  <edge id=":J00_2" function="internal">
+    <lane id=":J00_2_0" index="0" allow="passenger bus motorcycle" speed="13.89" length="15.00" width="3.50" shape="201.75,192.50 201.75,207.50" />
+  </edge>
+  <edge id=":J00_3" function="internal">
+    <lane id=":J00_3_0" index="0" allow="passenger bus motorcycle" speed="13.89" length="15.00" width="3.50" shape="192.50,198.25 207.50,198.25" />
+  </edge>
+  <edge id="J00_E_in" from="B_J00_E" to="J00" priority="1" length="200.00">
+    <lane id="J00_E_in_0" index="0" speed="13.89" length="200.00" width="3.50" shape="400.00,201.75 207.50,201.75" />
+  </edge>
+  <edge id="J00_E_out" from="J00" to="B_J00_E" priority="1" length="200.00">
+    <lane id="J00_E_out_0" index="0" speed="13.89" length="200.00" width="3.50" shape="207.50,198.25 400.00,198.25" />
+  </edge>
+  <edge id="J00_N_in" from="B_J00_N" to="J00" priority="1" length="200.00">
+    <lane id="J00_N_in_0" index="0" speed="13.89" length="200.00" width="3.50" shape="198.25,400.00 198.25,207.50" />
+  </edge>
+  <edge id="J00_N_out" from="J00" to="B_J00_N" priority="1" length="200.00">
+    <lane id="J00_N_out_0" index="0" speed="13.89" length="200.00" width="3.50" shape="201.75,207.50 201.75,400.00" />
+  </edge>
+  <edge id="J00_S_in" from="B_J00_S" to="J00" priority="1" length="200.00">
+    <lane id="J00_S_in_0" index="0" speed="13.89" length="200.00" width="3.50" shape="201.75,0.00 201.75,192.50" />
+  </edge>
+  <edge id="J00_S_out" from="J00" to="B_J00_S" priority="1" length="200.00">
+    <lane id="J00_S_out_0" index="0" speed="13.89" length="200.00" width="3.50" shape="198.25,192.50 198.25,0.00" />
+  </edge>
+  <edge id="J00_W_in" from="B_J00_W" to="J00" priority="1" length="200.00">
+    <lane id="J00_W_in_0" index="0" speed="13.89" length="200.00" width="3.50" shape="0.00,198.25 192.50,198.25" />
+  </edge>
+  <edge id="J00_W_out" from="J00" to="B_J00_W" priority="1" length="200.00">
+    <lane id="J00_W_out_0" index="0" speed="13.89" length="200.00" width="3.50" shape="192.50,201.75 0.00,201.75" />
+  </edge>
+  <tlLogic id="J00" type="static" programID="vietnam_default" offset="0">
+    <phase duration="30" state="GrGr" name="P1_NS_THROUGH" />
+    <phase duration="3" state="yryr" name="P1_NS_THROUGH_YELLOW" />
+    <phase duration="2" state="rrrr" name="P1_NS_THROUGH_ALL_RED" />
+    <phase duration="30" state="rGrG" name="P2_EW_THROUGH" />
+    <phase duration="3" state="ryry" name="P2_EW_THROUGH_YELLOW" />
+    <phase duration="2" state="rrrr" name="P2_EW_THROUGH_ALL_RED" />
+  </tlLogic>
+  <junction id="B_J00_E" type="dead_end" x="400.00" y="200.00" incLanes="J00_E_out_0" intLanes="" shape="400.00,200.00 400.00,196.50 400.00,200.00" />
+  <junction id="B_J00_N" type="dead_end" x="200.00" y="400.00" incLanes="J00_N_out_0" intLanes="" shape="200.00,400.00 203.50,400.00 200.00,400.00" />
+  <junction id="B_J00_S" type="dead_end" x="200.00" y="0.00" incLanes="J00_S_out_0" intLanes="" shape="200.00,0.00 196.50,0.00 200.00,0.00" />
+  <junction id="B_J00_W" type="dead_end" x="0.00" y="200.00" incLanes="J00_W_out_0" intLanes="" shape="0.00,200.00 0.00,203.50 0.00,200.00" />
+  <junction id="J00" type="traffic_light" x="200.00" y="200.00" incLanes="J00_N_in_0 J00_E_in_0 J00_S_in_0 J00_W_in_0" intLanes=":J00_0_0 :J00_1_0 :J00_2_0 :J00_3_0" shape="196.50,207.50 203.50,207.50 203.94,205.28 204.50,204.50 205.28,203.94 206.28,203.61 207.50,203.50 207.50,196.50 205.28,196.06 204.50,195.50 203.94,194.72 203.61,193.72 203.50,192.50 196.50,192.50 196.06,194.72 195.50,195.50 194.72,196.06 193.72,196.39 192.50,196.50 192.50,203.50 194.72,203.94 195.50,204.50 196.06,205.28 196.39,206.28">
+    <request index="0" response="0000" foes="1010" cont="0" />
+    <request index="1" response="0101" foes="0101" cont="0" />
+    <request index="2" response="0000" foes="1010" cont="0" />
+    <request index="3" response="0101" foes="0101" cont="0" />
+  </junction>
+  <connection from="J00_E_in" to="J00_W_out" fromLane="0" toLane="0" allow="passenger bus motorcycle" via=":J00_1_0" tl="J00" linkIndex="1" dir="s" state="o" />
+  <connection from="J00_N_in" to="J00_S_out" fromLane="0" toLane="0" allow="passenger bus motorcycle" via=":J00_0_0" tl="J00" linkIndex="0" dir="s" state="O" />
+  <connection from="J00_S_in" to="J00_N_out" fromLane="0" toLane="0" allow="passenger bus motorcycle" via=":J00_2_0" tl="J00" linkIndex="2" dir="s" state="O" />
+  <connection from="J00_W_in" to="J00_E_out" fromLane="0" toLane="0" allow="passenger bus motorcycle" via=":J00_3_0" tl="J00" linkIndex="3" dir="s" state="o" />
+  <connection from=":J00_0" to="J00_S_out" fromLane="0" toLane="0" dir="s" state="M" />
+  <connection from=":J00_1" to="J00_W_out" fromLane="0" toLane="0" dir="s" state="M" />
+  <connection from=":J00_2" to="J00_N_out" fromLane="0" toLane="0" dir="s" state="M" />
+  <connection from=":J00_3" to="J00_E_out" fromLane="0" toLane="0" dir="s" state="M" />
+</net>

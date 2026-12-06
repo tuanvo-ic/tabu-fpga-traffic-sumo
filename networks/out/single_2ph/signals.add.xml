@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <tlLogic id="J00" type="static" programID="compare_fsm" offset="0">
+    <phase duration="9999" state="GrGr" name="P1_NS_THROUGH" />
+    <phase duration="9999" state="yryr" name="P1_NS_THROUGH_YELLOW" />
+    <phase duration="9999" state="rrrr" name="P1_NS_THROUGH_ALL_RED" />
+    <phase duration="9999" state="rGrG" name="P2_EW_THROUGH" />
+    <phase duration="9999" state="ryry" name="P2_EW_THROUGH_YELLOW" />
+    <phase duration="9999" state="rrrr" name="P2_EW_THROUGH_ALL_RED" />
+  </tlLogic>
+  <tlLogic id="J00" type="actuated" programID="compare_actuated" offset="0">
+    <param key="max-gap" value="3.0" />
+    <param key="detector-gap" value="2.0" />
+    <param key="passing-time" value="2.0" />
+    <param key="show-detectors" value="false" />
+    <phase duration="60" minDur="10" maxDur="60" state="GrGr" name="P1_NS_THROUGH" />
+    <phase duration="3" state="yryr" name="P1_NS_THROUGH_YELLOW" />
+    <phase duration="2" state="rrrr" name="P1_NS_THROUGH_ALL_RED" />
+    <phase duration="60" minDur="10" maxDur="60" state="rGrG" name="P2_EW_THROUGH" />
+    <phase duration="3" state="ryry" name="P2_EW_THROUGH_YELLOW" />
+    <phase duration="2" state="rrrr" name="P2_EW_THROUGH_ALL_RED" />
+  </tlLogic>
+</additional>

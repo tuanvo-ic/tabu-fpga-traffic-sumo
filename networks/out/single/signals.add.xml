@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional>
+  <tlLogic id="J00" type="static" programID="compare_fsm" offset="0">
+    <phase duration="9999" state="GGGrrrrrGGGrrrrr" name="P1_NS_THROUGH_RIGHT" />
+    <phase duration="9999" state="yyyrrrrryyyrrrrr" name="P1_NS_THROUGH_RIGHT_YELLOW" />
+    <phase duration="9999" state="rrrrrrrrrrrrrrrr" name="P1_NS_THROUGH_RIGHT_ALL_RED" />
+    <phase duration="9999" state="rrrGrrrrrrrGrrrr" name="P2_NS_LEFT_PROTECTED" />
+    <phase duration="9999" state="rrryrrrrrrryrrrr" name="P2_NS_LEFT_PROTECTED_YELLOW" />
+    <phase duration="9999" state="rrrrrrrrrrrrrrrr" name="P2_NS_LEFT_PROTECTED_ALL_RED" />
+    <phase duration="9999" state="rrrrGGGrrrrrGGGr" name="P3_EW_THROUGH_RIGHT" />
+    <phase duration="9999" state="rrrryyyrrrrryyyr" name="P3_EW_THROUGH_RIGHT_YELLOW" />
+    <phase duration="9999" state="rrrrrrrrrrrrrrrr" name="P3_EW_THROUGH_RIGHT_ALL_RED" />
+    <phase duration="9999" state="rrrrrrrGrrrrrrrG" name="P4_EW_LEFT_PROTECTED" />
+    <phase duration="9999" state="rrrrrrryrrrrrrry" name="P4_EW_LEFT_PROTECTED_YELLOW" />
+    <phase duration="9999" state="rrrrrrrrrrrrrrrr" name="P4_EW_LEFT_PROTECTED_ALL_RED" />
+  </tlLogic>
+  <tlLogic id="J00" type="actuated" programID="compare_actuated" offset="0">
+    <param key="max-gap" value="3.0" />
+    <param key="detector-gap" value="2.0" />
+    <param key="passing-time" value="2.0" />
+    <param key="show-detectors" value="false" />
+    <phase duration="60" minDur="10" maxDur="60" state="GGGrrrrrGGGrrrrr" name="P1_NS_THROUGH_RIGHT" />
+    <phase duration="3" state="yyyrrrrryyyrrrrr" name="P1_NS_THROUGH_RIGHT_YELLOW" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" name="P1_NS_THROUGH_RIGHT_ALL_RED" />
+    <phase duration="60" minDur="10" maxDur="60" state="rrrGrrrrrrrGrrrr" name="P2_NS_LEFT_PROTECTED" />
+    <phase duration="3" state="rrryrrrrrrryrrrr" name="P2_NS_LEFT_PROTECTED_YELLOW" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" name="P2_NS_LEFT_PROTECTED_ALL_RED" />
+    <phase duration="60" minDur="10" maxDur="60" state="rrrrGGGrrrrrGGGr" name="P3_EW_THROUGH_RIGHT" />
+    <phase duration="3" state="rrrryyyrrrrryyyr" name="P3_EW_THROUGH_RIGHT_YELLOW" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" name="P3_EW_THROUGH_RIGHT_ALL_RED" />
+    <phase duration="60" minDur="10" maxDur="60" state="rrrrrrrGrrrrrrrG" name="P4_EW_LEFT_PROTECTED" />
+    <phase duration="3" state="rrrrrrryrrrrrrry" name="P4_EW_LEFT_PROTECTED_YELLOW" />
+    <phase duration="2" state="rrrrrrrrrrrrrrrr" name="P4_EW_LEFT_PROTECTED_ALL_RED" />
+  </tlLogic>
+</additional>

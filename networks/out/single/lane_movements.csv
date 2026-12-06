@@ -1,0 +1,17 @@
+junction,approach,lane,edge,to_edge,movement,allow,link_index,link_index2,green_phase,phase_name
+J00,N,0,J00_N_in,J00_W_out,right,passenger bus motorcycle,0,,1,P1_NS_THROUGH_RIGHT
+J00,N,0,J00_N_in,J00_S_out,straight,bus,1,,1,P1_NS_THROUGH_RIGHT
+J00,N,1,J00_N_in,J00_S_out,straight,passenger bus motorcycle,2,,1,P1_NS_THROUGH_RIGHT
+J00,N,2,J00_N_in,J00_E_out,left,passenger bus motorcycle,3,,2,P2_NS_LEFT_PROTECTED
+J00,E,0,J00_E_in,J00_N_out,right,passenger bus motorcycle,4,,3,P3_EW_THROUGH_RIGHT
+J00,E,0,J00_E_in,J00_W_out,straight,bus,5,,3,P3_EW_THROUGH_RIGHT
+J00,E,1,J00_E_in,J00_W_out,straight,passenger bus motorcycle,6,,3,P3_EW_THROUGH_RIGHT
+J00,E,2,J00_E_in,J00_S_out,left,passenger bus motorcycle,7,,4,P4_EW_LEFT_PROTECTED
+J00,S,0,J00_S_in,J00_E_out,right,passenger bus motorcycle,8,,1,P1_NS_THROUGH_RIGHT
+J00,S,0,J00_S_in,J00_N_out,straight,bus,9,,1,P1_NS_THROUGH_RIGHT
+J00,S,1,J00_S_in,J00_N_out,straight,passenger bus motorcycle,10,,1,P1_NS_THROUGH_RIGHT
+J00,S,2,J00_S_in,J00_W_out,left,passenger bus motorcycle,11,,2,P2_NS_LEFT_PROTECTED
+J00,W,0,J00_W_in,J00_S_out,right,passenger bus motorcycle,12,,3,P3_EW_THROUGH_RIGHT
+J00,W,0,J00_W_in,J00_E_out,straight,bus,13,,3,P3_EW_THROUGH_RIGHT
+J00,W,1,J00_W_in,J00_E_out,straight,passenger bus motorcycle,14,,3,P3_EW_THROUGH_RIGHT
+J00,W,2,J00_W_in,J00_N_out,left,passenger bus motorcycle,15,,4,P4_EW_LEFT_PROTECTED

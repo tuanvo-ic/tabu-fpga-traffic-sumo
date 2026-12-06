@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<nodes>
+  <node id="J00" x="0.00" y="0.00" type="traffic_light" tlLayout="opposites" />
+  <node id="B_J00_N" x="0.00" y="200.00" type="priority" />
+  <node id="B_J00_E" x="200.00" y="0.00" type="priority" />
+  <node id="B_J00_S" x="0.00" y="-200.00" type="priority" />
+  <node id="B_J00_W" x="-200.00" y="0.00" type="priority" />
+</nodes>
