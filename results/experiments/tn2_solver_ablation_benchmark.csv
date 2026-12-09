@@ -1,0 +1,37 @@
+tier,solver,n_instances,n_free_mean,opt_gap_mean_pct,opt_gap_p95_pct,raw_onehot_valid_pct,solve_ms_mean,solve_ms_p95
+Tier1_Single_4ph,Exact-HiGHS,24,27.7,0.0,0.0,100.0,46.267,83.487
+Tier1_Single_4ph,"Tabu-Vanilla (1bit,Cold)",24,27.7,49.1351,133.4105,100.0,2.817,3.174
+Tier1_Single_4ph,Tabu-BitFlip-Warm (1bit),24,27.7,37.247,73.2784,100.0,2.799,2.956
+Tier1_Single_4ph,Tabu-Swap-Cold (FP12),24,27.7,3.5845,20.3996,100.0,5.558,5.741
+Tier1_Single_4ph,Tabu-Swap-Greedy (FP12),24,27.7,0.6791,5.8645,100.0,5.567,5.846
+Tier1_Single_4ph,FP12-SW-Tabu (Proposed),24,27.7,4.8447,28.8439,100.0,5.605,5.876
+Tier1_Single_4ph,FP12-Swap-SA (lambda=0),24,27.7,7.2185,30.4501,100.0,1.026,1.194
+Tier1_Single_4ph,SA-Cold,24,27.7,57.7926,119.4566,91.67,26.235,27.388
+Tier1_Single_4ph,SA-Warm,24,27.7,22.1284,42.004,100.0,26.162,27.266
+Tier1_Single_4ph,SQA-PIMC (Quantum-Insp),24,27.7,80.6582,157.6012,37.5,26.565,27.87
+Tier1_Single_4ph,dSB (Goto Ising),24,27.7,19.7384,43.7863,87.5,2.1,2.259
+Tier1_Single_4ph,bSB (Goto Ising),24,27.7,27.0152,69.977,20.83,1.703,1.821
+Tier2_Grid2x2_Coupled,Exact-HiGHS,24,115.7,0.0,0.0,100.0,529.972,1049.345
+Tier2_Grid2x2_Coupled,"Tabu-Vanilla (1bit,Cold)",24,115.7,60.9076,91.0077,100.0,2.897,3.125
+Tier2_Grid2x2_Coupled,Tabu-BitFlip-Warm (1bit),24,115.7,40.182,86.752,100.0,2.978,3.196
+Tier2_Grid2x2_Coupled,Tabu-Swap-Cold (FP12),24,115.7,6.8226,19.9591,100.0,5.821,6.284
+Tier2_Grid2x2_Coupled,Tabu-Swap-Greedy (FP12),24,115.7,0.9534,5.8643,100.0,5.804,6.282
+Tier2_Grid2x2_Coupled,FP12-SW-Tabu (Proposed),24,115.7,2.0669,8.0576,100.0,5.874,6.153
+Tier2_Grid2x2_Coupled,FP12-Swap-SA (lambda=0),24,115.7,39.1186,84.2511,100.0,1.049,1.109
+Tier2_Grid2x2_Coupled,SA-Cold,24,115.7,113.8323,160.5568,0.0,30.662,34.834
+Tier2_Grid2x2_Coupled,SA-Warm,24,115.7,39.6972,86.752,100.0,31.117,34.981
+Tier2_Grid2x2_Coupled,SQA-PIMC (Quantum-Insp),24,115.7,115.3747,164.0008,0.0,30.009,35.197
+Tier2_Grid2x2_Coupled,dSB (Goto Ising),24,115.7,71.8631,115.9348,4.17,4.958,5.708
+Tier2_Grid2x2_Coupled,bSB (Goto Ising),24,115.7,31.9523,56.9663,0.0,3.899,4.533
+Tier3_Grid4x4_Scaled,Exact-HiGHS,16,462.0,0.0,0.0,100.0,1509.476,1532.52
+Tier3_Grid4x4_Scaled,"Tabu-Vanilla (1bit,Cold)",16,462.0,40.0358,65.0478,100.0,3.506,3.948
+Tier3_Grid4x4_Scaled,Tabu-BitFlip-Warm (1bit),16,462.0,23.0748,66.19,100.0,3.344,3.74
+Tier3_Grid4x4_Scaled,Tabu-Swap-Cold (FP12),16,462.0,2.7925,10.165,100.0,7.104,7.897
+Tier3_Grid4x4_Scaled,Tabu-Swap-Greedy (FP12),16,462.0,0.3775,2.3735,100.0,6.942,7.746
+Tier3_Grid4x4_Scaled,FP12-SW-Tabu (Proposed),16,462.0,1.9627,12.1733,100.0,7.046,7.783
+Tier3_Grid4x4_Scaled,FP12-Swap-SA (lambda=0),16,462.0,18.7885,45.2409,100.0,1.289,1.459
+Tier3_Grid4x4_Scaled,SA-Cold,16,462.0,108.4897,172.2769,0.0,42.881,49.208
+Tier3_Grid4x4_Scaled,SA-Warm,16,462.0,18.8307,45.2409,100.0,42.901,51.754
+Tier3_Grid4x4_Scaled,SQA-PIMC (Quantum-Insp),16,462.0,114.5502,164.6102,0.0,48.552,57.365
+Tier3_Grid4x4_Scaled,dSB (Goto Ising),16,462.0,77.9408,119.2336,0.0,26.738,32.381
+Tier3_Grid4x4_Scaled,bSB (Goto Ising),16,462.0,20.4453,43.4652,0.0,21.814,43.413

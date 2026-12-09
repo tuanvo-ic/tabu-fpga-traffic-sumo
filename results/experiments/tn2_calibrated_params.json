@@ -1,0 +1,46 @@
+{
+  "calibration_protocol": "D2_disjoint_heldout_SC3_SC4",
+  "test_set_isolated": [
+    "single_SC2",
+    "grid2x2_SC2",
+    "grid4x4_scaled_from_SC2"
+  ],
+  "n_calib_instances": 12,
+  "tabu": {
+    "tenure": 8,
+    "max_iters": 160,
+    "calib_gap_pct": 4.051
+  },
+  "swap_sa": {
+    "beta_start": 2.0,
+    "beta_end": 24.0,
+    "max_steps": 480,
+    "calib_gap_pct": 20.559
+  },
+  "sa": {
+    "beta_start": 0.2,
+    "beta_end": 6.0,
+    "n_sweeps": 60,
+    "n_reads": 4
+  },
+  "sqa": {
+    "temp_T": 0.18,
+    "gamma_start": 3.0,
+    "gamma_end": 0.02,
+    "trotter_slices": 6,
+    "n_sweeps": 40,
+    "calib_gap_pct": 96.057
+  },
+  "dsb": {
+    "dt_sb": 0.25,
+    "n_agents": 24,
+    "n_steps": 120,
+    "calib_gap_pct": 48.105
+  },
+  "bsb": {
+    "dt_sb": 0.6,
+    "n_agents": 24,
+    "n_steps": 120,
+    "calib_gap_pct": 21.683
+  }
+}

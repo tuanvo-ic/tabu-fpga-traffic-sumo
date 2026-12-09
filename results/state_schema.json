@@ -1,0 +1,32 @@
+{
+  "description": "One JSON object per junction per decision cycle; controller-visible data only.",
+  "signal_fields": [
+    "tl_id",
+    "signal_mode",
+    "current_phase",
+    "target_phase",
+    "phase_name",
+    "elapsed_green_s",
+    "remaining_transition_s",
+    "sumo_phase_index",
+    "fsm_state",
+    "forced_switches",
+    "rejected_requests"
+  ],
+  "units": {
+    "arrivals_pcu_s": "PCU/s",
+    "bus_head_wait_s": "s",
+    "bus_waiting": "vehicles",
+    "elapsed_green_s": "s",
+    "head_wait_s": "s",
+    "link_occupancy_uv": "fraction_0_1",
+    "occupancy": "fraction_0_1",
+    "occupancy_far": "fraction_0_1",
+    "occupancy_mid": "fraction_0_1",
+    "occupancy_near": "fraction_0_1",
+    "queue_pcu": "PCU",
+    "red_elapsed_s": "s",
+    "remaining_transition_s": "s",
+    "sim_time_s": "s"
+  }
+}
