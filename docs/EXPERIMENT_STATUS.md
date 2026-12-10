@@ -1,0 +1,8 @@
+# EXPERIMENT STATUS TRACKER
+
+| Experiment | Current Artifact State | Validity Notes | Action Required |
+| :--- | :--- | :--- | :--- |
+| **TN1 (`Grid 2×2` + `SC5`)** | `results/experiments/tn1_grid2x2_comparison.csv` (`125` runs: `SC1–SC5 × 5 seeds × 5 controllers`) | **REFRESHED** after `FIX-001..006` + `IMP-001`. `0` failures, `0` teleports across all `125` runs (`25` paired blocks). | None for `Grid 2×2`; optionally increase seeds from `5` to `>= 10` per scenario for single-scenario Wilcoxon power. |
+| **TN1 (`Single`)** | `results/experiments/tn1_single_comparison.csv` (`5` runs: `SC3 × 1 seed`) | Exploratory single-seed snapshot retained for Tier 1 reference (`n=1 < 6`, descriptive only). | Optional multi-seed batch if Tier 1 SUMO table is required in final paper. |
+| **TN2 (Ablation & Ising)** | `results/experiments/tn2_solver_ablation_benchmark.csv` (`25 ms` budget) + `tn2_calibrated_params.json` + `tn2_calibrated_equal_work.csv` (`D2` calibrated, no wall-clock cap) | **REFRESHED** after `FIX-004`, `IMP-001` & `IMP-003`: confirms `Swap-Move Tabu` (`0.000%–1.087%` Greedy / `0.486%–2.588%` 5s Warm-Start) holds even when `SA`/`SQA`/`dSB`/`bSB`/`Swap-SA` are `D2`-calibrated and run `620–938 ms` unbounded (`no-time-cap`). | Complete (`D2` protocol and equal-work benchmark archived). |
+| **TN3 (Bit-Width)** | `results/experiments/tn3_fpga_bitwidth_study.csv` + `results/fpga_testvectors/grid2x2_coupled_8bit_golden/` | **REFRESHED** after `FIX-002`/`004`/`005`: tight bounds (`B=8 -> G:10, dE:11, E:13`, `0` overflows) + sparse ELLPACK `.mem` (`14.5×` BRAM compression). | RTL co-simulation once Verilog/HLS module is written (`IMP-004`). |
